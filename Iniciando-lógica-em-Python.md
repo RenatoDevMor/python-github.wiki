@@ -16,7 +16,7 @@
 
 <!-- <a style="text-align: center;">
 
-## 👀 Encontre-me
+# 👀 Encontre-me
 
 
 <p align="center">
@@ -42,7 +42,7 @@
 </p>
 </p>
 
-## 📌 Menu
+# 📌 Menu
 
 - [Descrição](#-descrição)
 - [Programas](#-programas)
@@ -54,7 +54,7 @@
 
 
 
-## 📜 Descrição
+# 📜 Descrição
 
 Este repositório contém uma série de exercícios de Python que foram resolvidos com o objetivo de praticar a linguagem de programação Python e aprimorar minhas habilidades de programação. Os exercícios foram resolvidos com base em um curso de Python que fiz na Digital Innovation One. Cada exercício é um programa Python que resolve um problema específico. Os programas são simples e fáceis de entender, mas são úteis para praticar a sintaxe e a lógica de programação em Python.
 
@@ -67,7 +67,7 @@ O objetivos deste repositório são:
 
 - Criar abordagens com o uso de funções, classes, módulos, pacotes, programação orientada a objetos.
 
-## 🖥️ Programas
+# 🖥️ Programas
 
 - [Deixando tudo pronto](./Exercicios_Python/001%20-%20Deixando%20tudo%20pronto.py)
 - [Respondendo ao usuário](./Exercicios_Python/002%20-%20Respondendo%20ao%20Usuário.py)
@@ -98,7 +98,7 @@ A seguir, são apresentados os programas Python que foram resolvidos para pratic
 O objetivo principal desses 20 programas é gerar um conteúdo para praticas as funcionalidades do `GitHub`, como `issues`, `pull requests`, `wiki`, `branches`, `forks`, `releases`, `tags`, `GitHub Pages`, `GitHub Actions`, `GitHub CLI`, `GitHub Desktop`, `GitHub Gist`, `GitHub Copilot`, `GitHub Codespaces`, `GitHub Discussions`, `GitHub Sponsors`, `GitHub Security Lab`, `GitHub Archive Program`, `GitHub Education`, `GitHub Learning Lab`, `GitHub Campus Experts`, `GitHub Stars`.
 
 
-## 🎁 Como Contribuir
+# 🎁 Como Contribuir
 
 Se você deseja contribuir para este repositório, siga as etapas abaixo:
 
@@ -109,11 +109,11 @@ Se você deseja contribuir para este repositório, siga as etapas abaixo:
 5. Faça o push para a branch criada: `git push origin minha-feature`.
 6. Abra um pull request neste repositório.
 
-## 🔓 Licença
+# 🔓 Licença
 
 Este projeto está licenciado sob a [MIT License](LICENSE).
 
-## 🎉 Agradecimentos 
+# 🎉 Agradecimentos 
 
 **Digital Innovation One:** Agradeço à Digital Innovation One por proporcionar recursos educacionais valiosos que contribuíram para o desenvolvimento dos meus projetos.
 
