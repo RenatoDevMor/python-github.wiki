@@ -51,9 +51,6 @@
 - [Licença](#-licença)
 - [Agradecimentos](#-agradecimentos)
 
-
-
-
 # 📜 Descrição
 
 Este repositório contém uma série de exercícios de Python que foram resolvidos com o objetivo de praticar a linguagem de programação Python e aprimorar minhas habilidades de programação. Os exercícios foram resolvidos com base em um curso de Python que fiz na Digital Innovation One. Cada exercício é um programa Python que resolve um problema específico. Os programas são simples e fáceis de entender, mas são úteis para praticar a sintaxe e a lógica de programação em Python.
@@ -92,11 +89,9 @@ O objetivos deste repositório são:
 
 ## 🎯 Propósito Central do Projeto
 
-
 A seguir, são apresentados os programas Python que foram resolvidos para praticar a linguagem de programação Python e aprimorar minhas habilidades de programação. Cada programa é um exercício que resolve um problema específico. Os programas são simples e fáceis de entender, mas são úteis para praticar a sintaxe e a lógica de programação em Python.
 
 O objetivo principal desses 20 programas é gerar um conteúdo para praticas as funcionalidades do `GitHub`, como `issues`, `pull requests`, `wiki`, `branches`, `forks`, `releases`, `tags`, `GitHub Pages`, `GitHub Actions`, `GitHub CLI`, `GitHub Desktop`, `GitHub Gist`, `GitHub Copilot`, `GitHub Codespaces`, `GitHub Discussions`, `GitHub Sponsors`, `GitHub Security Lab`, `GitHub Archive Program`, `GitHub Education`, `GitHub Learning Lab`, `GitHub Campus Experts`, `GitHub Stars`.
-
 
 # 🎁 Como Contribuir
 
@@ -129,11 +124,9 @@ Agradeço profundamente à comunidade Python e à equipe de desenvolvimento por 
   <img src="https://www.python.org/static/community_logos/python-logo.png" width="100" alt="Python">
 </a>
 
-
 **VS Code:** Agradeço à equipe do Visual Studio Code pelo incrível editor que facilita o desenvolvimento deste projeto.
 
 [<img src="https://code.visualstudio.com/assets/favicon.ico" width="30">](https://code.visualstudio.com/)
-
 
 **GitHub:** Agradeço à equipe do GitHub por fornecer uma plataforma de desenvolvimento colaborativo que facilita o compartilhamento de projetos.
 
