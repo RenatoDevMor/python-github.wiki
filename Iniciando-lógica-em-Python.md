@@ -15,9 +15,6 @@
 <br>
 
 <!-- <a style="text-align: center;">
-    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Eyes.png" alt="Eyes" width="25" height="25" style="vertical-align: top; " />
-    <h2 align="center">Encontre-me</h2> -->
-</a>
 
 ## 👀 Encontre-me
 
@@ -145,3 +142,50 @@ Agradeço profundamente à comunidade Python e à equipe de desenvolvimento por 
 [![GitHub](https://github.githubassets.com/favicons/favicon.png)](https://github.com/RenatoMor)
 
 Copyright © 2024 / RenatoMor
+
+
+## P3 - Repetindo Textos
+Neste projeto, o objetivo é repetir um texto informado pelo usuário um número de vezes também informado pelo usuário.
+
+Repetindo textos v1: Nesta abordagem sem a utilização do GitHub Copilot, o texto é repetido sem implementar nenhuma formatação adicional na saída
+
+Output:
+
+print(resultado)
+GitHub Copilot
+Repetindo textos v2: Nesta abordagem com a utilização do GitHub Copilot, o texto é repetido com um caractere separador entre cada repetição e a saída é formatada em uma tabela.
+
+Output:
+
+print(f"{'\n\rTexto':<10} {'Repetições':<15} {'Resultado':<10}")
+print(f"{texto:<10} {repetir:<15} {resultado:<10}")
+
+## Exemplo de código
+
+print("Repetindo textos v1")
+print("-"*20)
+
+texto = input("Digite uma string: ")
+repetir = int(input("Digite um número: "))
+
+resultado = texto * repetir
+
+print(resultado)
+
+print("\n")
+print("-"*100)
+print("\n")
+
+print("Repetindo textos v2")
+print("-"*20)
+texto = input("Digite uma string: ")
+repetir = int(input("Digite um número: "))
+
+resultado = (texto + ' • ') * repetir
+
+print(f"{'\n\rTexto':<10} {'Repetições':<15} {'Resultado':<10}")
+print(f"{texto:<10} {repetir:<15} {resultado:<10}")
+    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Eyes.png" alt="Eyes" width="25" height="25" style="vertical-align: top; " />
+    <h2 align="center">Encontre-me</h2> -->
+</a>
+
